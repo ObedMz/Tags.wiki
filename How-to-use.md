@@ -14,14 +14,14 @@ config:
 ## Set the placeholder
 
 This plugin use placeholderAPI to show the player tag in whatever you want, and we create an option to create your own placeholder for the plugin.
-
+**remenber** that you only can create the base placeholder, the identifier still be player, example: 
 ```yml
   
 config:
   #The placeholder would be %tag_player%
-  placeholder: "tag_player"
+  placeholder: "tag"
 ```
-
+if in "placeholder:" you set "potato" your placeholder value to get player tag would be "%potato_player%"
 ## Set max length
 
 Tag plugin, give you the option to set a max length for a tag to prevent any bug!
